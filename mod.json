@@ -1,0 +1,22 @@
+{
+	"geode": "6.1.0",
+	"version": "v1.2.0",
+	"gd": {
+		"win": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091",
+		"android": "2.2091"
+	},
+	"id": "adyagd.godlikefaces",
+	"name": "GodlikeFaces",
+	"developers": ["AdyaGD", "hiimjasmine00"],
+	"description": "Adds the Mythic Faces concept by robtop ingame\nUnofficial faces by @RobtopGemes on twitter!",
+	"repository": "https://github.com/AdyaGMD/GodLikeFaces",
+	"resources": {
+        "spritesheets": {
+			"GodlikeDiffSheet": [
+				"resources/*.png"
+			]
+		}
+    }
+}
